@@ -1,0 +1,1 @@
+<p><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/NPC's">NPC's</a></p>

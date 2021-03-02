@@ -1,1 +1,91 @@
-The NPC sprites
+<h1>The NPC's</h1>
+
+<!--Angler-->
+<h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Angler.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Angler">Angler</a></h2>
+<p><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Angler.png" download>PNG</a></p>
+<p><a href="https://raw.githubusercontent.com/SoaringGecko/Terraria-Vector-Images/678fc65b6557622b3e03630ae84f91143eafc3a3/NPC/Angler.svg" download>SVG</a></p>
+<p><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Angler.pdf" download>PDF</a></p>
+
+<!--Arms Dealer-->
+<h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Arms_Dealer.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Arms-Dealer">Arms Dealer</a></h2>
+
+<!--Clothier-->
+<h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Clothier.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Clothier">Clothier</a></h2>
+
+<!--Cyborg-->
+<h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Cyborg.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Cyborg">Cyborg</a></h2>
+
+<!--Demolitionist-->
+<h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Demolitionist.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Demolitionist">Demolitionist</a></h2>
+
+<!--Dryad-->
+<h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Dryad.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Dryad">Dryad</a></h2>
+
+<!--Dye Trader-->
+<h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Dye_Trader.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Dye-Trader">Dye Trader</a></h2>
+
+<!--Goblin Tinkerer-->
+<h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Goblin_Tinkerer.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Goblin-Tinkerer">Goblin Tinkerer</a></h2>
+
+<!--Golfer-->
+<h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Golfer.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Golfer">Golfer</a></h2>
+
+<!--Guide-->
+<h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Guide.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Guide">Guide</a></h2>
+
+<!--Mechanic-->
+<h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Mechanic.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Mechanic">Mechanic</a></h2>
+
+<!--Merchant-->
+<h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Merchant.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Merchant">Merchant</a></h2>
+
+<!--Nurse-->
+<h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Nurse.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Nurse">Nurse</a></h2>
+
+<!--Old Man-->
+<h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Old_Man.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Old-Man">Old Man</a></h2>
+
+<!--Painter-->
+<h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Painter.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Painter">Painter</a></h2>
+
+<!--Party Girl-->
+<h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Party_Girl.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Party-Girl">Party Girl</a></h2>
+
+<!--Pirate-->
+<h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Pirate.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Pirate">Pirate</a></h2>
+
+<!--Princess-->
+<h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Princess.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Princess">Princess</a></h2>
+
+<!--Santa Claus-->
+<h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Santa_Claus.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Santa-Claus">Santa Claus</a></h2>
+
+<!--Skeleton Merchant-->
+<h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Skeleton_Merchant.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Skeleton-Merchant">Skeleton Merchant</a></h2>
+
+<!--Steampunker-->
+<h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Steampunker.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Steampunker">Steampunker</a></h2>
+
+<!--Stylist-->
+<h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Stylist.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Stylist">Stylist</a></h2>
+
+<!--Tavernkeep-->
+<h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Tavernkeep.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Tavernkeep">Tavernkeep</a></h2>
+
+<!--Tax Collector-->
+<h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Tax_Collector.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Tax-Collector">Tax Collector</a></h2>
+
+<!--Traveling Merchant-->
+<h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Traveling_Merchant.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Traveling-Merchant">Traveling Merchant</a></h2>
+
+<!--Truffle-->
+<h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Truffle.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Truffle">Truffle</a></h2>
+
+<!--Witch Doctor-->
+<h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Witch_Doctor.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Witch-Doctor">Witch Doctor</a></h2>
+
+<!--Wizard-->
+<h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Wizard.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Wizard">Wizard</a></h2>
+
+<!--Zoologist-->
+<h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Zoologist.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Zoologist">Zoologist</a></h2>

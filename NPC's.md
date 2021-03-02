@@ -33,6 +33,9 @@
 
 <!--Dryad-->
 <h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Dryad.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Dryad">Dryad</a></h2>
+<p><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Dryad.png" download>PNG</a></p>
+<p><a href="https://raw.githubusercontent.com/SoaringGecko/Terraria-Vector-Images/678fc65b6557622b3e03630ae84f91143eafc3a3/NPC/Dryad.svg" download>SVG</a></p>
+<p><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Dryad.pdf" download>PDF</a></p>
 
 <!--Dye Trader-->
 <h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Dye_Trader.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Dye-Trader">Dye Trader</a></h2>

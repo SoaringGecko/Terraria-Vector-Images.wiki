@@ -39,6 +39,9 @@
 
 <!--Dye Trader-->
 <h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Dye_Trader.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Dye-Trader">Dye Trader</a></h2>
+<p><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Dye_Trader.png" download>PNG</a></p>
+<p><a href="https://raw.githubusercontent.com/SoaringGecko/Terraria-Vector-Images/678fc65b6557622b3e03630ae84f91143eafc3a3/NPC/Angler.svg" download>SVG</a></p>
+<p><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Dye_Trader.pdf" download>PDF</a></p>
 
 <!--Goblin Tinkerer-->
 <h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Goblin_Tinkerer.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Goblin-Tinkerer">Goblin Tinkerer</a></h2>

@@ -21,6 +21,9 @@
 
 <!--Cyborg-->
 <h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Cyborg.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Cyborg">Cyborg</a></h2>
+<p><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Cyborg.png" download>PNG</a></p>
+<p><a href="https://raw.githubusercontent.com/SoaringGecko/Terraria-Vector-Images/678fc65b6557622b3e03630ae84f91143eafc3a3/NPC/Cyborg.svg" download>SVG</a></p>
+<p><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Cyborg.pdf" download>PDF</a></p>
 
 <!--Demolitionist-->
 <h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Demolitionist.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Demolitionist">Demolitionist</a></h2>

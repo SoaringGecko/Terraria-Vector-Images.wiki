@@ -1,4 +1,5 @@
 <h1>The NPC's</h1>
+<p>For the map Icons go to the NPC's specific page</p>
 
 <!--Angler-->
 <h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Angler.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Angler">Angler</a></h2>

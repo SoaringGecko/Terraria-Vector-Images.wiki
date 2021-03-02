@@ -4,7 +4,7 @@
 <p><a href="https://raw.githubusercontent.com/SoaringGecko/Terraria-Vector-Images/678fc65b6557622b3e03630ae84f91143eafc3a3/NPC/Clothier.svg" download>SVG</a></p>
 <p><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Clothier.pdf" download>PDF</a></p>
 <h2>Map Icon<img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Map_Icon/Map_Icon_Clothier.png"></h2>
-<p><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Map_Icon/Map_Icon_Clothier.png" download>PNG</a><p>
+<p><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Map_Icon/Map_Icon_Clothier.png" download>PNG</a></p>
 <p><a href="https://raw.githubusercontent.com/SoaringGecko/Terraria-Vector-Images/678fc65b6557622b3e03630ae84f91143eafc3a3/NPC/Map_Icon/Map_Icon_Clothier.svg" download>SVG</a></p>
 <p><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Map_Icon/Map_Icon_Angler.pdf" download>PDF</a></p>
 

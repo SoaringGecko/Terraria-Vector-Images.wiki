@@ -9,6 +9,9 @@
 
 <!--Arms Dealer-->
 <h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Arms_Dealer.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Arms-Dealer">Arms Dealer</a></h2>
+<p><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Arms_Dealer.png" download>PNG</a></p>
+<p><a href="https://raw.githubusercontent.com/SoaringGecko/Terraria-Vector-Images/678fc65b6557622b3e03630ae84f91143eafc3a3/NPC/Arms_Dealer.svg" download>SVG</a></p>
+<p><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Arms_Dealer.pdf" download>PDF</a></p>
 
 <!--Clothier-->
 <h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Clothier.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Clothier">Clothier</a></h2>

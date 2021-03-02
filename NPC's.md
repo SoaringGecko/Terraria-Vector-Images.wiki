@@ -75,6 +75,9 @@
 
 <!--Nurse-->
 <h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Nurse.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Nurse">Nurse</a></h2>
+<p><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Nurse.png" download>PNG</a></p>
+<p><a href="https://raw.githubusercontent.com/SoaringGecko/Terraria-Vector-Images/678fc65b6557622b3e03630ae84f91143eafc3a3/NPC/Nurse.svg" download>SVG</a></p>
+<p><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Nurse.pdf" download>PDF</a></p>
 
 <!--Old Man-->
 <h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Old_Man.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Old-Man">Old Man</a></h2>

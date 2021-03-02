@@ -87,6 +87,9 @@
 
 <!--Painter-->
 <h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Painter.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Painter">Painter</a></h2>
+<p><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Painter.png" download>PNG</a></p>
+<p><a href="https://raw.githubusercontent.com/SoaringGecko/Terraria-Vector-Images/678fc65b6557622b3e03630ae84f91143eafc3a3/NPC/Painter.svg" download>SVG</a></p>
+<p><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Painter.pdf" download>PDF</a></p>
 
 <!--Party Girl-->
 <h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Party_Girl.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Party-Girl">Party Girl</a></h2>

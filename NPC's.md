@@ -45,6 +45,9 @@
 
 <!--Goblin Tinkerer-->
 <h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Goblin_Tinkerer.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Goblin-Tinkerer">Goblin Tinkerer</a></h2>
+<p><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Goblin_Tinkerer.png" download>PNG</a></p>
+<p><a href="https://raw.githubusercontent.com/SoaringGecko/Terraria-Vector-Images/678fc65b6557622b3e03630ae84f91143eafc3a3/NPC/Goblin_Tinkerer.svg" download>SVG</a></p>
+<p><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Goblin_Tinkerer.pdf" download>PDF</a></p>
 
 <!--Golfer-->
 <h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Golfer.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Golfer">Golfer</a></h2>

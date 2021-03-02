@@ -1,5 +1,5 @@
 <h1>The NPC's</h1>
-<p>For the Map Icons/Bound sprites go to the NPC's specific page</p>
+<p>For things like the Map Icons, Bound NPC's, and the Fox Zoologist sprites go to the NPC's specific page</p>
 
 <!--Angler-->
 <h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Angler.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Angler">Angler</a></h2>

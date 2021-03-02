@@ -69,6 +69,9 @@
 
 <!--Merchant-->
 <h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Merchant.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Merchant">Merchant</a></h2>
+<p><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Merchant.png" download>PNG</a></p>
+<p><a href="https://raw.githubusercontent.com/SoaringGecko/Terraria-Vector-Images/678fc65b6557622b3e03630ae84f91143eafc3a3/NPC/Merchant.svg" download>SVG</a></p>
+<p><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Merchant.pdf" download>PDF</a></p>
 
 <!--Nurse-->
 <h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Nurse.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Nurse">Nurse</a></h2>

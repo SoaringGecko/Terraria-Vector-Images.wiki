@@ -15,6 +15,9 @@
 
 <!--Clothier-->
 <h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Clothier.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Clothier">Clothier</a></h2>
+<p><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Clothier.png" download>PNG</a></p>
+<p><a href="https://raw.githubusercontent.com/SoaringGecko/Terraria-Vector-Images/678fc65b6557622b3e03630ae84f91143eafc3a3/NPC/Clothier.svg" download>SVG</a></p>
+<p><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Clothier.pdf" download>PDF</a></p>
 
 <!--Cyborg-->
 <h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Cyborg.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Cyborg">Cyborg</a></h2>

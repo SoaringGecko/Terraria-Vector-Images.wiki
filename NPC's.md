@@ -93,6 +93,9 @@
 
 <!--Party Girl-->
 <h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Party_Girl.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Party-Girl">Party Girl</a></h2>
+<p><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Party_Girl.png" download>PNG</a></p>
+<p><a href="https://raw.githubusercontent.com/SoaringGecko/Terraria-Vector-Images/678fc65b6557622b3e03630ae84f91143eafc3a3/NPC/Party_Girl.svg" download>SVG</a></p>
+<p><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Party_Girl.pdf" download>PDF</a></p>
 
 <!--Pirate-->
 <h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Pirate.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Pirate">Pirate</a></h2>

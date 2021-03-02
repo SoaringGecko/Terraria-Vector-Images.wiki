@@ -99,6 +99,9 @@
 
 <!--Pirate-->
 <h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Pirate.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Pirate">Pirate</a></h2>
+<p><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Pirate.png" download>PNG</a></p>
+<p><a href="https://raw.githubusercontent.com/SoaringGecko/Terraria-Vector-Images/678fc65b6557622b3e03630ae84f91143eafc3a3/NPC/Pirate.svg" download>SVG</a></p>
+<p><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Pirate.pdf" download>PDF</a></p>
 
 <!--Princess-->
 <h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Princess.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Princess">Princess</a></h2>

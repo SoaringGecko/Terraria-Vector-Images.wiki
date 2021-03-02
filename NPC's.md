@@ -63,6 +63,9 @@
 
 <!--Mechanic-->
 <h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Mechanic.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Mechanic">Mechanic</a></h2>
+<p><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Mechanic.png" download>PNG</a></p>
+<p><a href="https://raw.githubusercontent.com/SoaringGecko/Terraria-Vector-Images/678fc65b6557622b3e03630ae84f91143eafc3a3/NPC/Mechanic.svg" download>SVG</a></p>
+<p><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Mechanic.pdf" download>PDF</a></p>
 
 <!--Merchant-->
 <h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Merchant.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Merchant">Merchant</a></h2>

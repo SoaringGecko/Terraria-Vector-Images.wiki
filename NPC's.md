@@ -105,36 +105,72 @@
 
 <!--Princess-->
 <h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Princess.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Princess">Princess</a></h2>
+<p><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Princess.png" download>PNG</a></p>
+<p><a href="https://raw.githubusercontent.com/SoaringGecko/Terraria-Vector-Images/678fc65b6557622b3e03630ae84f91143eafc3a3/NPC/Princess.svg" download>SVG</a></p>
+<p><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Princess.pdf" download>PDF</a></p>
 
 <!--Santa Claus-->
 <h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Santa_Claus.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Santa-Claus">Santa Claus</a></h2>
+<p><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Santa_Claus.png" download>PNG</a></p>
+<p><a href="https://raw.githubusercontent.com/SoaringGecko/Terraria-Vector-Images/678fc65b6557622b3e03630ae84f91143eafc3a3/NPC/Santa_Claus.svg" download>SVG</a></p>
+<p><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Santa_Claus.pdf" download>PDF</a></p>
 
 <!--Skeleton Merchant-->
 <h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Skeleton_Merchant.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Skeleton-Merchant">Skeleton Merchant</a></h2>
+<p><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Skeleton_Merchant.png" download>PNG</a></p>
+<p><a href="https://raw.githubusercontent.com/SoaringGecko/Terraria-Vector-Images/678fc65b6557622b3e03630ae84f91143eafc3a3/NPC/Skeleton_Merchant.svg" download>SVG</a></p>
+<p><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Skeleton_Merchant.pdf" download>PDF</a></p>
 
 <!--Steampunker-->
 <h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Steampunker.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Steampunker">Steampunker</a></h2>
+<p><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Steampunker.png" download>PNG</a></p>
+<p><a href="https://raw.githubusercontent.com/SoaringGecko/Terraria-Vector-Images/678fc65b6557622b3e03630ae84f91143eafc3a3/NPC/Steampunker.svg" download>SVG</a></p>
+<p><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Steampunker.pdf" download>PDF</a></p>
 
 <!--Stylist-->
 <h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Stylist.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Stylist">Stylist</a></h2>
+<p><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Stylist.png" download>PNG</a></p>
+<p><a href="https://raw.githubusercontent.com/SoaringGecko/Terraria-Vector-Images/678fc65b6557622b3e03630ae84f91143eafc3a3/NPC/Stylist.svg" download>SVG</a></p>
+<p><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Stylist.pdf" download>PDF</a></p>
 
 <!--Tavernkeep-->
 <h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Tavernkeep.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Tavernkeep">Tavernkeep</a></h2>
+<p><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Tavernkeep.png" download>PNG</a></p>
+<p><a href="https://raw.githubusercontent.com/SoaringGecko/Terraria-Vector-Images/678fc65b6557622b3e03630ae84f91143eafc3a3/NPC/Tavernkeep.svg" download>SVG</a></p>
+<p><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Tavernkeep.pdf" download>PDF</a></p>
 
 <!--Tax Collector-->
 <h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Tax_Collector.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Tax-Collector">Tax Collector</a></h2>
+<p><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Tax_Collector.png" download>PNG</a></p>
+<p><a href="https://raw.githubusercontent.com/SoaringGecko/Terraria-Vector-Images/678fc65b6557622b3e03630ae84f91143eafc3a3/NPC/Tax_Collector.svg" download>SVG</a></p>
+<p><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Tax_Collector.pdf" download>PDF</a></p>
 
 <!--Traveling Merchant-->
 <h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Traveling_Merchant.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Traveling-Merchant">Traveling Merchant</a></h2>
+<p><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Traveling_Merchant.png" download>PNG</a></p>
+<p><a href="https://raw.githubusercontent.com/SoaringGecko/Terraria-Vector-Images/678fc65b6557622b3e03630ae84f91143eafc3a3/NPC/Traveling_Merchant.svg" download>SVG</a></p>
+<p><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Traveling_Merchant.pdf" download>PDF</a></p>
 
 <!--Truffle-->
 <h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Truffle.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Truffle">Truffle</a></h2>
+<p><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Truffle.png" download>PNG</a></p>
+<p><a href="https://raw.githubusercontent.com/SoaringGecko/Terraria-Vector-Images/678fc65b6557622b3e03630ae84f91143eafc3a3/NPC/Truffle.svg" download>SVG</a></p>
+<p><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Truffle.pdf" download>PDF</a></p>
 
 <!--Witch Doctor-->
 <h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Witch_Doctor.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Witch-Doctor">Witch Doctor</a></h2>
+<p><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Witch_Doctor.png" download>PNG</a></p>
+<p><a href="https://raw.githubusercontent.com/SoaringGecko/Terraria-Vector-Images/678fc65b6557622b3e03630ae84f91143eafc3a3/NPC/Witch_Doctor.svg" download>SVG</a></p>
+<p><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Witch_Doctor.pdf" download>PDF</a></p>
 
 <!--Wizard-->
 <h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Wizard.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Wizard">Wizard</a></h2>
+<p><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Wizard.png" download>PNG</a></p>
+<p><a href="https://raw.githubusercontent.com/SoaringGecko/Terraria-Vector-Images/678fc65b6557622b3e03630ae84f91143eafc3a3/NPC/Wizard.svg" download>SVG</a></p>
+<p><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Wizard.pdf" download>PDF</a></p>
 
 <!--Zoologist-->
 <h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Zoologist.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Zoologist">Zoologist</a></h2>
+<p><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Zoologist.png" download>PNG</a></p>
+<p><a href="https://raw.githubusercontent.com/SoaringGecko/Terraria-Vector-Images/678fc65b6557622b3e03630ae84f91143eafc3a3/NPC/Zoologist.svg" download>SVG</a></p>
+<p><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Zoologist.pdf" download>PDF</a></p>

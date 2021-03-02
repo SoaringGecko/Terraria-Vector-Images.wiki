@@ -51,6 +51,9 @@
 
 <!--Golfer-->
 <h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Golfer.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Golfer">Golfer</a></h2>
+<p><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Golfer.png" download>PNG</a></p>
+<p><a href="https://raw.githubusercontent.com/SoaringGecko/Terraria-Vector-Images/678fc65b6557622b3e03630ae84f91143eafc3a3/NPC/Golfer.svg" download>SVG</a></p>
+<p><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Golfer.pdf" download>PDF</a></p>
 
 <!--Guide-->
 <h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Guide.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Guide">Guide</a></h2>

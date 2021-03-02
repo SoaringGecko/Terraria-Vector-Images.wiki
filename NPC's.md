@@ -81,6 +81,9 @@
 
 <!--Old Man-->
 <h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Old_Man.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Old-Man">Old Man</a></h2>
+<p><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Old_Man.png" download>PNG</a></p>
+<p><a href="https://raw.githubusercontent.com/SoaringGecko/Terraria-Vector-Images/678fc65b6557622b3e03630ae84f91143eafc3a3/NPC/Old_Man.svg" download>SVG</a></p>
+<p><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Old_Man.pdf" download>PDF</a></p>
 
 <!--Painter-->
 <h2><img src="https://github.com/SoaringGecko/Terraria-Vector-Images/raw/main/NPC/Painter.png"><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/Painter">Painter</a></h2>

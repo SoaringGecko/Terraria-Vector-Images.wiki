@@ -8,3 +8,11 @@
 
 <h2>Main Pages</h2>
 <p><a href="https://github.com/SoaringGecko/Terraria-Vector-Images/wiki/NPC's">NPC's</a></p>
+
+## Things being added
+- [x] NPC's
+- [ ] Bosses (has most of it done)
+- [ ] Achievements
+- [ ] Items
+- [ ] Enemies
+- [ ] Anything else I may be forgetting

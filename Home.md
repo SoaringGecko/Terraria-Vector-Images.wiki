@@ -11,7 +11,7 @@
 
 ## Things being added
 - [x] NPC's
-- [ ] Bosses (has most of it done)
+- [ ] Bosses (not added to wiki)
 - [ ] Achievements
 - [ ] Items
 - [ ] Enemies
